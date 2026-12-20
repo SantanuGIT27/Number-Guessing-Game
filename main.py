@@ -1,6 +1,6 @@
 import random
-attempts = 0
-i = 0
+attempts = None
+i = None
 print("Welcome to the number Guessing Game!! ")
 print("Guess a number between 1 and 100 ")
 choice = 1
